@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CloudLaunch | AWS Deployment Demo</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <main class="hero">
+    <div class="eyebrow">CODOMAX · CLOUD DEPLOYMENT PROJECT</div>
+    <h1>Building for the cloud.</h1>
+    <p class="intro">A lightweight Flask application prepared for deployment on Amazon EC2,
+      with private asset storage on Amazon S3 and role-based access through IAM.</p>
+    <div class="actions">
+      <a class="primary" href="/health">Check application health</a>
+      <a class="secondary" href="https://aws.amazon.com/" target="_blank" rel="noreferrer">Explore AWS</a>
+    </div>
+    <section class="cards">
+      <article><span>01</span><h2>Compute</h2><p>Run the Flask service on an EC2 Linux instance behind Nginx.</p></article>
+      <article><span>02</span><h2>Storage</h2><p>Keep static project assets in an S3 bucket with controlled access.</p></article>
+      <article><span>03</span><h2>Identity</h2><p>Use an EC2 instance role instead of hard-coded AWS credentials.</p></article>
+    </section>
+    <footer>Demo application · No AWS resources are created by running this code locally.</footer>
+  </main>
+</body>
+</html>
